@@ -1,0 +1,35 @@
+IRCC Processing Times: Months Left Analysis
+==================================================
+Analysis Date: 2025-10-15 11:06:42
+Data Period: August 2023 - August 2025
+
+Monthly Breakdown:
+------------------------------
+      July 2024:  3 months left
+    August 2024:  4 months left
+ September 2024:  4 months left
+   October 2024:  5 months left
+  November 2024:  7 months left
+  December 2024:  8 months left
+   January 2025:  9 months left
+  February 2025: 10 months left
+     March 2025: 10 months left
+     April 2025: 11 months left
+       May 2025: 12 months left
+      June 2025: 13 months left
+      July 2025: 13 months left
+    August 2025: 14 months left
+ September 2025: 14 months left
+
+Summary Statistics:
+------------------------------
+Average months left: 9.1
+Minimum months left: 3
+Maximum months left: 14
+Total records analyzed: 15
+
+Data Source:
+------------------------------
+Real-time data scraped from IRCC website
+URL: https://www.canada.ca/en/immigration-refugees-citizenship/services/application/check-processing-times.html
+Processing type: Provincial Nominees (Non-Express Entry)

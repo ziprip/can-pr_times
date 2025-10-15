@@ -1,0 +1,32 @@
+IRCC Processing Times: People Ahead Analysis
+==================================================
+Analysis Date: 2025-10-15 11:07:03
+Data Period: July 2024 - September 2025
+
+Monthly Breakdown:
+----------------------------------------
+      July 2024:  13,800 people
+    August 2024:  17,500 people (+3,700)
+ September 2024:  21,700 people (+4,200)
+   October 2024:  29,300 people (+7,600)
+  November 2024:  37,100 people (+7,800)
+  December 2024:  44,800 people (+7,700)
+   January 2025:  51,800 people (+7,000)
+  February 2025:  57,400 people (+5,600)
+     March 2025:  62,200 people (+4,800)
+     April 2025:  67,700 people (+5,500)
+       May 2025:  72,800 people (+5,100)
+      June 2025:  77,900 people (+5,100)
+      July 2025:  82,100 people (+4,200)
+    August 2025:  86,200 people (+4,100)
+ September 2025:  89,900 people (+3,700)
+
+Summary Statistics:
+------------------------------
+Average people ahead: 54,147
+Minimum people ahead: 13,800
+Maximum people ahead: 89,900
+Total increase: 76,100 people
+Average monthly increase: 5,436 people
+Largest monthly increase: 7,800 people
+Total records analyzed: 15
